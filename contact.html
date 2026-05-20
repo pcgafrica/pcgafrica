@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Contact — PCG</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="contact">
+<header class="nav">
+  <div class="nav__inner">
+    <a href="index.html" class="nav__brand" aria-label="PCG">
+      <img src="assets/wordmark-dark.png" alt="PCG" />
+    </a>
+    <nav class="nav__links" aria-label="Primary">
+      <a class="nav__link" href="index.html">Home</a>
+      <a class="nav__link" href="about.html">About</a>
+      <a class="nav__link" href="services.html">Services</a>
+      <a class="nav__link" href="industries.html">Industries</a>
+      <a class="nav__link" href="work.html">Work</a>
+      <a class="nav__link" href="careers.html">Careers</a>
+    </nav>
+    <a class="nav__contact active" href="contact.html">Contact</a>
+  </div>
+</header>
+<main>
+
+<section class="surface-paper" data-screen-label="01 Header">
+  <div class="page-head reveal">
+    <span class="eyebrow page-head__eyebrow">Contact</span>
+    <h1 class="display page-head__title">Start a conversation.</h1>
+    <p class="lede page-head__sub">Tell us about the project. Stage, scope, sector — what you have and what's missing. We respond within one business day.</p>
+  </div>
+</section>
+
+<section class="surface-paper" data-screen-label="02 Form" style="padding-bottom:60px;">
+  <div class="contact-grid reveal">
+    <form class="form" onsubmit="event.preventDefault(); this.querySelector('.success').hidden=false;">
+      <div class="field"><label for="cf-name">Name</label><input id="cf-name" type="text" required /></div>
+      <div class="field"><label for="cf-company">Organisation</label><input id="cf-company" type="text" /></div>
+      <div class="field"><label for="cf-email">Email</label><input id="cf-email" type="email" required /></div>
+      <div class="field"><label for="cf-sector">Sector</label>
+        <select id="cf-sector">
+          <option>Oil &amp; Gas</option><option>Mining</option><option>Energy &amp; Utilities</option>
+          <option>Infrastructure &amp; Rail</option><option>Industrial</option>
+          <option>Real Estate</option><option>Rural Development</option>
+          <option>Software &amp; BPO</option><option>Other</option>
+        </select>
+      </div>
+      <div class="field"><label for="cf-stage">Project stage</label>
+        <select id="cf-stage">
+          <option>Pre-engagement / planning</option>
+          <option>Active execution</option>
+          <option>Recovery / turnaround</option>
+          <option>Advisory only</option>
+        </select>
+      </div>
+      <div class="field"><label for="cf-brief">Brief</label><textarea id="cf-brief" placeholder="Scope, location, current state, what's needed." rows="5" required></textarea></div>
+      <button class="btn" type="submit">Send enquiry</button>
+      <p class="success" hidden style="color:var(--green); font-size:15px; margin:0;">Received. We'll respond within one business day.</p>
+    </form>
+
+    <aside class="info-block">
+      <div>
+        <h4>Direct</h4>
+        <p>info@pcgafrica.co.za</p>
+      </div>
+      <div>
+        <h4>Headquarters</h4>
+        <p>Johannesburg · Gauteng · South Africa</p>
+      </div>
+      <div>
+        <h4>Internationally distributed</h4>
+        <p style="color:var(--ink-soft); font-size:15px; line-height:1.5;">PCG team members operate from the Netherlands, the United Kingdom and the UAE — engagements coordinated through the Johannesburg HQ.</p>
+      </div>
+      <div>
+        <h4>Brand &amp; press</h4>
+        <p style="color:var(--ink-soft); font-size:15px;">Brand &amp; Marketing — PCG<br/>info@pcgafrica.co.za</p>
+      </div>
+    </aside>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div class="footer__inner">
+    <div class="footer__top">
+      PCG — Project Consultancy Group — is a project consultancy headquartered in Johannesburg, South Africa, with team members operating from the Netherlands, the United Kingdom and the United Arab Emirates. We deliver projects with clarity, control and confidence. For project enquiries write to <a href="mailto:info@pcgafrica.co.za">info@pcgafrica.co.za</a>.
+    </div>
+    <div class="footer__cols">
+      <div class="footer__col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About PCG</a></li>
+          <li><a href="about.html#values">Values</a></li>
+          <li><a href="about.html#trajectory">Trajectory</a></li>
+          <li><a href="careers.html">Careers</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html">Planning &amp; Controls</a></li>
+          <li><a href="services.html">Recovery &amp; Turnaround</a></li>
+          <li><a href="services.html">Procurement</a></li>
+          <li><a href="services.html">Software &amp; Audit</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Industries</h4>
+        <ul>
+          <li><a href="industries.html">Heavy industry</a></li>
+          <li><a href="industries.html">Infrastructure &amp; Rail</a></li>
+          <li><a href="industries.html">Development</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="contact.html">Get in touch</a></li>
+          <li><a href="mailto:info@pcgafrica.co.za">info@pcgafrica.co.za</a></li>
+          <li><a href="#">LinkedIn</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Selected work</h4>
+        <ul>
+          <li><a href="work.html">Case studies</a></li>
+          <li><a href="work.html#tongaat">Tongaat Hulett</a></li>
+          <li><a href="work.html#uae">UAE project</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Locations</h4>
+        <ul>
+          <li>Johannesburg HQ</li>
+          <li>Netherlands</li>
+          <li>United Kingdom</li>
+          <li>United Arab Emirates</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div>© 2016—2026 PCG · Project Consultancy Group · Johannesburg, South Africa</div>
+      <div class="footer__legal">
+        <a href="#">Privacy</a><a href="#">Terms</a><a href="#">B-BBEE</a><a href="#">Sitemap</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>
